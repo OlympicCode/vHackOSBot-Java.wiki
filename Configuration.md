@@ -3,6 +3,7 @@ vHackOSBot-Java works on services, those are processes responsible for each part
 
 | Node        | Description        | Default value  | Arguments |
 | ------------- | ------------- | - | ------------- |
-| `update.enabled` | Enables UpdateService, responsible for upgrading and boosting your tasks | $1600 |a |
-| col 2 is      | centered      |   $12 | |
-| zebra stripes | are neat      |    $1 | a|
+| `update.enabled` | Enables UpdateService, responsible for upgrading and boosting your tasks. | true | |
+| `networking.enabled`      | Enables NetworkingService, responsible for attacking and bruteforcing other players.    |   true | |
+| `misc.enabled` | Enables MiscService, responsible for the netcoin miner and the ranking history on the `stats` command.     | true | |
+| `server.enabled` | Enables ServerService, responsible for opening packages and updating your server nodes | true | |
